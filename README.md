@@ -1,131 +1,22 @@
-<div align="center">
+![Cabanas de madeira sob a neve em Red Dead Redemption 2](assets/cabanas-na-neve.jpg)
 
-<a href="https://tenor.com/view/rdr2-arthur-morgan-horse-riding-horse-walking-horse-gif-19842663">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/rdr2-panorama-red-still.png" />
-  <img src="assets/rdr2-panorama-red.gif" width="100%" alt="Cena panorâmica de Red Dead Redemption 2 em tons vermelhos: Arthur Morgan cavalgando ao pôr do sol, com movimento real do jogo" />
-</picture>
-</a>
+# Lucas
 
-<br />
+Desenvolvedor de software com foco em automação de processos, ferramentas para games e aplicações web e multiplataforma.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/frontier-greeting-still.png" />
-  <img src="assets/frontier-greeting.gif" width="100%" alt="Bem-vindo à fronteira — saudação animada em um diário de faroeste" />
-</picture>
+## Projeto em destaque
 
-**Desenvolvedor de Software · Automação de Processos · Aplicações Multiplataforma**
+**[Festum Estação](https://github.com/Lczinzx2006/estacao-releases)** reúne gestão de estoque, importação de pedidos, organização de arquivos e comunicação de equipe. Disponível para Windows, macOS e Android, com interface web para iPhone.
 
-<a href="#automacoes"><img src="assets/nav-automation.svg" width="120" alt="Ver automações" /></a>
-<a href="#games"><img src="assets/nav-games.svg" width="120" alt="Ver ferramentas para games" /></a>
-<a href="#web"><img src="assets/nav-web.svg" width="120" alt="Ver aplicações web" /></a>
+[Downloads e atualizações](https://github.com/Lczinzx2006/estacao-releases/releases) · [Suporte](https://github.com/Lczinzx2006/estacao-releases/issues)
 
-<br />
+## Outros projetos
 
-<a href="https://github.com/Lczinzx2006/estacao-releases"><img src="assets/button-festum.svg" width="170" alt="Festum Estação" /></a>
-<a href="https://github.com/Lczinzx2006/estacao-releases/releases"><img src="assets/button-downloads.svg" width="170" alt="Downloads" /></a>
-<a href="https://github.com/Lczinzx2006/estacao-releases/issues"><img src="assets/button-support.svg" width="170" alt="Suporte" /></a>
+| Projeto | Área | Status |
+| --- | --- | --- |
+| [LX Menu](https://github.com/Lczinzx2006/lxmenu) | Ferramentas para games | Pausado, em revisão |
+| LX Play | Aplicação web e PWA | Pausado, em revisão |
 
-<br />
+## Tecnologias
 
-</div>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/frontier-trail-still.png" />
-  <img src="assets/frontier-trail.gif" width="100%" alt="Separador vermelho animado com um marcador percorrendo a trilha" />
-</picture>
-
-## <img src="assets/section-trail.svg" width="100%" alt="No caminho" />
-
-Uso IA como apoio para desenvolver, testar e evoluir os projetos, aprendendo com cada desafio.
-
-<table>
-<tr>
-<td width="50%"><img src="assets/frontier-profile.svg" width="100%" alt="Lucas — desenvolvimento de software, automação, games e aplicações web" /></td>
-<td width="50%"><a href="https://github.com/Lczinzx2006/estacao-releases"><img src="assets/frontier-focus.svg" width="100%" alt="Foco atual: Festum Estação, ferramentas de produção, gestão e criação" /></a></td>
-</tr>
-</table>
-
-### Três frentes de desenvolvimento
-
-<a id="automacoes"></a>
-
-**Automação e produtividade** — simplificar processos, organizar operações e conectar ferramentas. O Festum Estação é o projeto principal desta frente.
-
-<a id="games"></a>
-
-**Ferramentas para games** — interfaces em português e utilitários voltados à experiência dos jogadores. O **lxmenu está pausado**, em revisão e sem novas publicações.
-
-<a id="web"></a>
-
-**Aplicações web** — sites, interfaces responsivas e aplicações instaláveis como PWA. O **LX Play está pausado**, em revisão e sem novas publicações.
-
-<br />
-
-## <img src="assets/section-project.svg" width="100%" alt="Projeto em destaque" />
-
-<a href="https://github.com/Lczinzx2006/estacao-releases">
-  <img src="assets/festum-western-card.svg" width="100%" alt="Festum Estação — automação, gestão e criação. Windows, macOS e Android. Abrir downloads." />
-</a>
-
-<img src="assets/festum-functions.svg" width="100%" alt="Produção: importação de pedidos, identificação de SKUs e organização de arquivos. Gestão: estoque, reenvios, histórico e planilhas. Criação: ferramentas de imagens e bibliotecas de produção. Equipe: conversas individuais, grupos, anexos, notificações e sincronização entre computadores. Multiplataforma: Windows, macOS, Android e interface web para iPhone." />
-
-<a href="https://github.com/Lczinzx2006/estacao-releases/releases"><img src="assets/button-downloads.svg" width="188" alt="Baixar o Festum Estação" /></a>
-
-<sub>O código-fonte do Festum é privado. O repositório público disponibiliza os instaladores e as atualizações.</sub>
-
-<br />
-
-## <img src="assets/section-tools.svg" width="100%" alt="Na mochila" />
-
-<img src="assets/frontier-technologies.svg" width="100%" alt="Interface: React, TypeScript e Tailwind CSS. Desktop: Tauri e Rust. Web: JavaScript, HTML, CSS e PWA. Dados: Supabase e PostgreSQL. Testes: Vitest e Testing Library. Versionamento e distribuição: Git, GitHub e GitHub Actions." />
-
-<br />
-
-## <img src="assets/section-journal.svg" width="100%" alt="Diário de desenvolvimento" />
-
-<details>
-<summary><b>✦ Abrir o diário de fronteira</b></summary>
-
-<br />
-
-<img src="assets/frontier-journal.svg" width="100%" alt="Observar a operação: transformar necessidades do dia a dia em ferramentas práticas e criar interfaces claras em português. Construir com cuidado: testar cada mudança, preservar o aprovado e aprender melhorando um projeto de cada vez." />
-
-</details>
-
-<br />
-
-## <img src="assets/section-contact.svg" width="100%" alt="Correspondência" />
-
-<a id="suporte"></a>
-
-<img src="assets/frontier-support.svg" width="100%" alt="Suporte do Festum: abra uma issue com a versão, o dispositivo e os passos para reproduzir o problema. Antes de enviar anexos públicos, remova senhas, tokens e dados pessoais." />
-
-<a href="https://github.com/Lczinzx2006/estacao-releases/issues"><img src="assets/button-support.svg" width="188" alt="Abrir suporte do Festum" /></a>
-
-<a id="apoio"></a>
-
-<details>
-<summary><b>✦ Apoie o desenvolvimento</b></summary>
-
-<br />
-
-<img src="assets/frontier-contribute.svg" width="100%" alt="Colabore com testes e sugestões. Doações não estão ativadas. O suporte não depende de contribuição financeira." />
-
-</details>
-
-<br />
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/frontier-trail-still.png" />
-  <img src="assets/frontier-trail.gif" width="100%" alt="Separador vermelho animado com um marcador percorrendo a trilha" />
-</picture>
-
-<br />
-
----
-
-<div align="center">
-
-<sub>LCZINZX2006 &nbsp; · &nbsp; UM PROJETO DE CADA VEZ.</sub>
-
-</div>
+React · TypeScript · Tailwind CSS · Tauri · Rust · Supabase · PostgreSQL · GitHub Actions
