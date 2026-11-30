@@ -1,9 +1,5 @@
 ![Cabanas de madeira sob a neve em Red Dead Redemption 2](assets/cabanas-na-neve.jpg)
 
-# Lucas
-
-<img src="assets/arthur-morgan.jpg" align="right" width="132" alt="Arthur Morgan de chapéu e casaco azul" />
-
 Desenvolvo software para automatizar rotinas, criar ferramentas para jogos e levar aplicações ao navegador e a diferentes plataformas.
 
 Meu principal projeto é o **Festum Estação**, que reúne ferramentas de produção, estoque e comunicação de equipe.
