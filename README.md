@@ -2,21 +2,46 @@
 
 # Lucas
 
-Desenvolvedor de software com foco em automação de processos, ferramentas para games e aplicações web e multiplataforma.
+<img src="assets/arthur-morgan.jpg" align="right" width="132" alt="Arthur Morgan de chapéu e casaco azul" />
 
-## Projeto em destaque
+Desenvolvo software para automatizar rotinas, criar ferramentas para jogos e levar aplicações ao navegador e a diferentes plataformas.
 
-**[Festum Estação](https://github.com/Lczinzx2006/estacao-releases)** reúne gestão de estoque, importação de pedidos, organização de arquivos e comunicação de equipe. Disponível para Windows, macOS e Android, com interface web para iPhone.
+Meu principal projeto é o **Festum Estação**, que reúne ferramentas de produção, estoque e comunicação de equipe.
 
-[Downloads e atualizações](https://github.com/Lczinzx2006/estacao-releases/releases) · [Suporte](https://github.com/Lczinzx2006/estacao-releases/issues)
+[Projeto em destaque](#festum-estação) · [Outros projetos](#outros-projetos) · [Tecnologias](#tecnologias)
+
+## Festum Estação
+
+O Estação centraliza tarefas que vão do pedido à expedição e ajuda a equipe a acompanhar o trabalho no mesmo aplicativo.
+
+| Área | O que o app faz |
+| --- | --- |
+| Produção | Importa pedidos, identifica SKUs e organiza arquivos de produção. |
+| Gestão | Acompanha estoque, reenvios, histórico e planilhas. |
+| Criação | Reúne ferramentas de imagem e bibliotecas de produção. |
+| Equipe | Oferece conversas, grupos, anexos, notificações e sincronização. |
+
+Disponível para **Windows, macOS e Android**, com interface web para iPhone. O repositório público concentra os instaladores e as atualizações.
+
+[Repositório](https://github.com/Lczinzx2006/estacao-releases) · [Downloads e atualizações](https://github.com/Lczinzx2006/estacao-releases/releases) · [Suporte](https://github.com/Lczinzx2006/estacao-releases/issues)
 
 ## Outros projetos
 
-| Projeto | Área | Status |
-| --- | --- | --- |
-| [LX Menu](https://github.com/Lczinzx2006/lxmenu) | Ferramentas para games | Pausado, em revisão |
-| LX Play | Aplicação web e PWA | Pausado, em revisão |
+- **[LX Menu](https://github.com/Lczinzx2006/lxmenu)** — projeto experimental de interface para jogos, com navegação em português, busca, favoritos e perfis de opções.
+- **LX Play** — aplicação web de vídeo com catálogo, perfis individuais, retomada de reprodução e modo sofá para navegação a distância.
 
 ## Tecnologias
 
-React · TypeScript · Tailwind CSS · Tauri · Rust · Supabase · PostgreSQL · GitHub Actions
+| Área | Ferramentas |
+| --- | --- |
+| Interface | React, TypeScript e Tailwind CSS |
+| Desktop | Tauri e Rust |
+| Web | JavaScript, HTML, CSS e PWA |
+| Dados | Supabase e PostgreSQL |
+| Testes e distribuição | Vitest, Testing Library, Git e GitHub Actions |
+
+## Como trabalho
+
+Parto de uma tarefa real, desenho o fluxo e testo as mudanças antes de publicar. Uso IA como apoio à pesquisa, à implementação e à revisão.
+
+Para relatar um problema no Estação, abra uma [issue de suporte](https://github.com/Lczinzx2006/estacao-releases/issues) com a versão, o dispositivo e os passos para reproduzir.
